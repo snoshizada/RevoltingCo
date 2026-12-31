@@ -1,4 +1,4 @@
-<!DOCTYPE html><!DOCTYPE html>
+<!DOCTYPE html>
 <html lang="en">
 <head>
   <meta charset="utf-8">
@@ -220,15 +220,6 @@
     .next:hover { background-position: 0 0; color: white; }
     .next b { display: block; margin: 10px 0 0; font-size: clamp(40px, 6vw, 90px); }
 
-    .item { display: grid; grid-template-columns: 130px 1fr auto auto; gap: 24px; align-items: center; padding: 18px 0; border-bottom: 4px solid black; }
-    .item h2 { font-size: 34px; margin: 0; }
-    .item p { margin: 0; }
-    .amount { display: flex; align-items: center; }
-    .amount button { width: 44px; height: 44px; background: black; color: white; font-size: 22px; transition: background .4s; }
-    .amount button:hover { background: var(--red); }
-    .amount span { width: 44px; text-align: center; font-weight: 700; }
-    .item .price { width: 80px; text-align: right; font-size: 20px; }
-    .total { display: flex; justify-content: space-between; margin: 30px 0; font: 800 clamp(34px, 5vw, 70px)/1 Anybody, Impact, sans-serif; }
     .plain section { max-width: 700px; margin-bottom: 40px; }
     .plain section h2 { font-size: 40px; }
 
@@ -264,9 +255,6 @@
       .slide { padding: 40px 0; }
       .slide p { font-size: 34vw; }
       .slide img { width: 44vw; }
-      .item { grid-template-columns: 90px 1fr auto; gap: 12px 16px; }
-      .item .amount { grid-column: 2; }
-      .item .price { width: auto; }
       #menu, #menu nav { gap: 20px; }
     }
     @media (max-width: 620px) {
@@ -294,7 +282,6 @@
     <nav>
       <a href="#shop">Shop</a>
       <a href="#help">Help</a>
-      <a href="#bag">Bag <span id="count">0</span></a>
     </nav>
   </header>
 
@@ -318,37 +305,37 @@
         <h2>Butcher</h2>
         <p class="meaning">Robbery</p>
         <p class="price">T-shirt <span data-price="tee"></span>, hoodie <span data-price="hoodie"></span></p>
-        <a class="button" href="#butcher">Choose a size</a>
+        <a class="button" href="#butcher">See the Butcher</a>
       </article>
       <article data-design="eagle">
         <h2>Eagle</h2>
         <p class="meaning">No better state</p>
         <p class="price">T-shirt <span data-price="tee"></span>, hoodie <span data-price="hoodie"></span></p>
-        <a class="button" href="#eagle">Choose a size</a>
+        <a class="button" href="#eagle">See the Eagle</a>
       </article>
       <article data-design="moloch">
         <h2>Moloch</h2>
         <p class="meaning">Capital as a god</p>
         <p class="price">T-shirt <span data-price="tee"></span>, hoodie <span data-price="hoodie"></span></p>
-        <a class="button" href="#moloch">Choose a size</a>
+        <a class="button" href="#moloch">See the Moloch</a>
       </article>
       <article data-design="maw">
         <h2>Maw</h2>
         <p class="meaning">War as accumulation</p>
         <p class="price">T-shirt <span data-price="tee"></span>, hoodie <span data-price="hoodie"></span></p>
-        <a class="button" href="#maw">Choose a size</a>
+        <a class="button" href="#maw">See the Maw</a>
       </article>
       <article data-design="deaths-head">
         <h2>Death’s head</h2>
         <p class="meaning">Social murder</p>
         <p class="price">T-shirt <span data-price="tee"></span>, hoodie <span data-price="hoodie"></span></p>
-        <a class="button" href="#deaths-head">Choose a size</a>
+        <a class="button" href="#deaths-head">See the Death’s head</a>
       </article>
       <article data-design="heart">
         <h2>Heart</h2>
         <p class="meaning">Fuel as class power</p>
         <p class="price">T-shirt <span data-price="tee"></span>, hoodie <span data-price="hoodie"></span></p>
-        <a class="button" href="#heart">Choose a size</a>
+        <a class="button" href="#heart">See the Heart</a>
       </article>
       </div>
       <div class="burst">
@@ -490,7 +477,7 @@
       <div class="blocks watch">
         <article>
           <h3 class="fade">Delivery</h3>
-          <p class="fade">Your delivery prices and times go here.</p>
+          <p class="fade">Printed to order in the UK. Checkout shows the delivery price for your address.</p>
         </article>
         <article>
           <h3 class="fade">Returns</h3>
@@ -498,7 +485,7 @@
         </article>
         <article>
           <h3 class="fade">Sizes</h3>
-          <p class="fade">Your size guide goes here.</p>
+          <p class="fade">S to XXL. There is a size guide on every buying page.</p>
         </article>
       </div>
     </section>
@@ -580,16 +567,8 @@
         <label><input type="radio" name="butcher-colour" value="black" checked><span>Black</span></label>
         <label><input type="radio" name="butcher-colour" value="white"><span>White</span></label>
       </fieldset>
-      <fieldset>
-        <legend>Size</legend>
-        <label><input type="radio" name="butcher-size" value="S"><span>S</span></label>
-        <label><input type="radio" name="butcher-size" value="M"><span>M</span></label>
-        <label><input type="radio" name="butcher-size" value="L"><span>L</span></label>
-        <label><input type="radio" name="butcher-size" value="XL"><span>XL</span></label>
-        <label><input type="radio" name="butcher-size" value="XXL"><span>XXL</span></label>
-      </fieldset>
-      <button class="button">Add to bag</button>
-      <p class="message" role="status"></p>
+      <a class="button" href="https://revoltingco.printify.me">Buy</a>
+      <p class="message"></p>
     </form>
     <section class="story"><h2 class="fade">Robbery</h2><p class="fade">Marx’s charge against capitalist farming was theft: the soil is plundered along with the worker. John Bellamy Foster built the theory of “metabolic rift” on this. The animal on the hook is the commons, and property is the knife.</p></section>
     <a class="next" href="#eagle">Next design <b>Eagle</b></a>
@@ -611,16 +590,8 @@
         <label><input type="radio" name="eagle-colour" value="black" checked><span>Black</span></label>
         <label><input type="radio" name="eagle-colour" value="white"><span>White</span></label>
       </fieldset>
-      <fieldset>
-        <legend>Size</legend>
-        <label><input type="radio" name="eagle-size" value="S"><span>S</span></label>
-        <label><input type="radio" name="eagle-size" value="M"><span>M</span></label>
-        <label><input type="radio" name="eagle-size" value="L"><span>L</span></label>
-        <label><input type="radio" name="eagle-size" value="XL"><span>XL</span></label>
-        <label><input type="radio" name="eagle-size" value="XXL"><span>XXL</span></label>
-      </fieldset>
-      <button class="button">Add to bag</button>
-      <p class="message" role="status"></p>
+      <a class="button" href="https://revoltingco.printify.me">Buy</a>
+      <p class="message"></p>
     </form>
     <section class="story"><h2 class="fade">No better state</h2><p class="fade">Kropotkin split socialists into those who would use the state and those working “to abolish the State and not to reform it”. This piece takes the second side. Winning control of the machine only changes who operates it.</p></section>
     <a class="next" href="#moloch">Next design <b>Moloch</b></a>
@@ -642,16 +613,8 @@
         <label><input type="radio" name="moloch-colour" value="black" checked><span>Black</span></label>
         <label><input type="radio" name="moloch-colour" value="white"><span>White</span></label>
       </fieldset>
-      <fieldset>
-        <legend>Size</legend>
-        <label><input type="radio" name="moloch-size" value="S"><span>S</span></label>
-        <label><input type="radio" name="moloch-size" value="M"><span>M</span></label>
-        <label><input type="radio" name="moloch-size" value="L"><span>L</span></label>
-        <label><input type="radio" name="moloch-size" value="XL"><span>XL</span></label>
-        <label><input type="radio" name="moloch-size" value="XXL"><span>XXL</span></label>
-      </fieldset>
-      <button class="button">Add to bag</button>
-      <p class="message" role="status"></p>
+      <a class="button" href="https://revoltingco.printify.me">Buy</a>
+      <p class="message"></p>
     </form>
     <section class="story"><h2 class="fade">Capital as a god</h2><p class="fade">This is Marx’s own image. He described interest-bearing capital as a Moloch “demanding the whole world as a sacrifice”. Growth without limit is a demand for victims without limit.</p></section>
     <a class="next" href="#maw">Next design <b>Maw</b></a>
@@ -673,16 +636,8 @@
         <label><input type="radio" name="maw-colour" value="black" checked><span>Black</span></label>
         <label><input type="radio" name="maw-colour" value="white"><span>White</span></label>
       </fieldset>
-      <fieldset>
-        <legend>Size</legend>
-        <label><input type="radio" name="maw-size" value="S"><span>S</span></label>
-        <label><input type="radio" name="maw-size" value="M"><span>M</span></label>
-        <label><input type="radio" name="maw-size" value="L"><span>L</span></label>
-        <label><input type="radio" name="maw-size" value="XL"><span>XL</span></label>
-        <label><input type="radio" name="maw-size" value="XXL"><span>XXL</span></label>
-      </fieldset>
-      <button class="button">Add to bag</button>
-      <p class="message" role="status"></p>
+      <a class="button" href="https://revoltingco.printify.me">Buy</a>
+      <p class="message"></p>
     </form>
     <section class="story"><h2 class="fade">War as accumulation</h2><p class="fade">Rosa Luxemburg held that armies broke up colonised societies to seize their means of production and force people into wage labour. One estimate puts militaries at about 5.5% of global emissions, though the data has large gaps.</p></section>
     <a class="next" href="#deaths-head">Next design <b>Death’s head</b></a>
@@ -704,16 +659,8 @@
         <label><input type="radio" name="deaths-head-colour" value="black" checked><span>Black</span></label>
         <label><input type="radio" name="deaths-head-colour" value="white"><span>White</span></label>
       </fieldset>
-      <fieldset>
-        <legend>Size</legend>
-        <label><input type="radio" name="deaths-head-size" value="S"><span>S</span></label>
-        <label><input type="radio" name="deaths-head-size" value="M"><span>M</span></label>
-        <label><input type="radio" name="deaths-head-size" value="L"><span>L</span></label>
-        <label><input type="radio" name="deaths-head-size" value="XL"><span>XL</span></label>
-        <label><input type="radio" name="deaths-head-size" value="XXL"><span>XXL</span></label>
-      </fieldset>
-      <button class="button">Add to bag</button>
-      <p class="message" role="status"></p>
+      <a class="button" href="https://revoltingco.printify.me">Buy</a>
+      <p class="message"></p>
     </form>
     <section class="story"><h2 class="fade">Social murder</h2><p class="fade">Engels used this term for early deaths caused by the conditions a ruling class imposes. Scholars now apply it to Grenfell, where the inquiry found every death avoidable and “systematic dishonesty” among product suppliers.</p></section>
     <a class="next" href="#heart">Next design <b>Heart</b></a>
@@ -735,37 +682,18 @@
         <label><input type="radio" name="heart-colour" value="black" checked><span>Black</span></label>
         <label><input type="radio" name="heart-colour" value="white"><span>White</span></label>
       </fieldset>
-      <fieldset>
-        <legend>Size</legend>
-        <label><input type="radio" name="heart-size" value="S"><span>S</span></label>
-        <label><input type="radio" name="heart-size" value="M"><span>M</span></label>
-        <label><input type="radio" name="heart-size" value="L"><span>L</span></label>
-        <label><input type="radio" name="heart-size" value="XL"><span>XL</span></label>
-        <label><input type="radio" name="heart-size" value="XXL"><span>XXL</span></label>
-      </fieldset>
-      <button class="button">Add to bag</button>
-      <p class="message" role="status"></p>
+      <a class="button" href="https://revoltingco.printify.me">Buy</a>
+      <p class="message"></p>
     </form>
     <section class="story"><h2 class="fade">Fuel as class power</h2><p class="fade">Andreas Malm argues that British mills adopted steam to gain power over labour, not because energy was scarce. On that reading, fossil fuel was a weapon against workers before it was a climate problem.</p></section>
     <a class="next" href="#butcher">Next design <b>Butcher</b></a>
   </main>
 
-  <main class="page plain" id="bag" data-title="Bag" hidden>
-    <h1 class="fade">Bag</h1>
-    <div id="items"></div>
-    <div id="paying">
-      <p class="total"><span>Total</span> <span id="total"></span></p>
-      <button class="button" id="checkout">Checkout</button>
-      <p class="message" id="checkout-message" role="status"></p>
-    </div>
-    <p id="empty">Your bag is empty. <a class="line" href="#shop">Go to the shop</a></p>
-  </main>
-
   <main class="page plain" id="help" data-title="Help" hidden>
     <h1 class="fade">Help</h1>
-    <section class="fade"><h2>Delivery</h2><p>Your delivery prices and times go here.</p></section>
+    <section class="fade"><h2>Delivery</h2><p>Printed to order in the UK. Checkout shows the delivery price for your address.</p></section>
     <section class="fade"><h2>Returns</h2><p>Your returns policy goes here.</p></section>
-    <section class="fade"><h2>Sizes</h2><p>Your size guide goes here.</p></section>
+    <section class="fade"><h2>Sizes</h2><p>S to XXL. There is a size guide on every buying page.</p></section>
     <section class="fade"><h2>Contact</h2><p>Your email address goes here.</p></section>
   </main>
 
@@ -777,7 +705,6 @@
         <a class="line" href="#front">Front page</a>
         <a class="line" href="#shop">Shop</a>
         <a class="line" href="#help">Help</a>
-        <a class="line" href="#bag">Bag</a>
       </nav>
     </div>
   </footer>
@@ -787,14 +714,23 @@
 
   <script src="https://cdn.jsdelivr.net/npm/lenis@1.1.20/dist/lenis.min.js"></script>
   <script>
-    const prices = { tee: 28, hoodie: 52 };
-    const names = { tee: 'T-shirt', hoodie: 'Hoodie' };
+    const prices = { tee: 22, hoodie: 45 };
+    const names = { tee: 'T-shirt', hoodie: 'hoodie' };
+    const store = 'https://revoltingco.printify.me/product/';
+    const links = {
+      'butcher': { tee: '37242269', hoodie: '37242265' },
+      'eagle': { tee: '37242261', hoodie: '37242259' },
+      'moloch': { tee: '37242260', hoodie: '37242257' },
+      'maw': { tee: '37242258', hoodie: '37242255' },
+      'deaths-head': { tee: '37242256', hoodie: '37242253' },
+      'heart': { tee: '37242254', hoodie: '37242251' }
+    };
     const menu = document.querySelector('#menu');
     const needles = document.querySelector('.needles');
     const lessMotion = matchMedia('(prefers-reduced-motion: reduce)').matches;
 
     document.querySelectorAll('[data-price]').forEach(function (place) {
-      place.textContent = '£' + prices[place.dataset.price];
+      place.textContent = '$' + prices[place.dataset.price];
     });
 
     let smooth = null;
@@ -852,7 +788,7 @@
         dress(picture, garment, colour);
       });
       document.querySelectorAll('.cards .price').forEach(function (price) {
-        price.textContent = '£' + prices[garment];
+        price.textContent = '$' + prices[garment];
       });
     }
     shopForm.addEventListener('change', updateShop);
@@ -864,78 +800,20 @@
       });
     });
 
-    let bag = [];
-    try { bag = JSON.parse(localStorage.getItem('revolting-bag')) || []; } catch (error) { bag = []; }
-
-    function showBag() {
-      try { localStorage.setItem('revolting-bag', JSON.stringify(bag)); } catch (error) {}
-      let count = 0;
-      let total = 0;
-      const list = document.querySelector('#items');
-      list.innerHTML = '';
-      bag.forEach(function (item, number) {
-        const cost = prices[item.garment] * item.amount;
-        count = count + item.amount;
-        total = total + cost;
-        const row = document.createElement('div');
-        row.className = 'item';
-        row.innerHTML = `
-          <img class="garment" src="images/${item.design}-${item.garment}-${item.colour}.webp" alt="">
-          <div><h2>${item.name}</h2><p>${names[item.garment]}, ${item.colour}, ${item.size}</p></div>
-          <div class="amount">
-            <button aria-label="Remove one">−</button>
-            <span>${item.amount}</span>
-            <button aria-label="Add one">+</button>
-          </div>
-          <p class="price">£${cost}</p>`;
-        const buttons = row.querySelectorAll('button');
-        buttons[0].addEventListener('click', function () {
-          item.amount = item.amount - 1;
-          if (item.amount === 0) bag.splice(number, 1);
-          showBag();
-        });
-        buttons[1].addEventListener('click', function () {
-          item.amount = item.amount + 1;
-          showBag();
-        });
-        list.append(row);
-      });
-      document.querySelector('#count').textContent = count;
-      document.querySelector('#total').textContent = '£' + total;
-      document.querySelector('#paying').hidden = count === 0;
-      document.querySelector('#empty').hidden = count > 0;
-      document.querySelector('#checkout-message').textContent = '';
-    }
-    showBag();
-
-    document.querySelectorAll('.product form').forEach(function (form) {
+    function showProduct(form) {
       const design = form.dataset.design;
-      const picture = form.parentElement.querySelector('.garment');
-      const message = form.querySelector('.message');
-      function read(name) { return form.elements[design + '-' + name].value; }
-      function showPrice() { form.querySelector('.price').textContent = '£' + prices[read('garment')]; }
-      showPrice();
-
-      form.addEventListener('change', function (event) {
-        message.textContent = '';
-        showPrice();
-        if (!event.target.name.endsWith('size')) dress(picture, read('garment'), read('colour'));
-      });
-
-      form.addEventListener('submit', function (event) {
-        event.preventDefault();
-        if (!read('size')) {
-          message.textContent = 'Choose a size first.';
-          return;
-        }
-        const same = bag.find(function (item) {
-          return item.design === design && item.garment === read('garment') && item.colour === read('colour') && item.size === read('size');
-        });
-        if (same) same.amount = same.amount + 1;
-        else bag.push({ design: design, name: form.dataset.name, garment: read('garment'), colour: read('colour'), size: read('size'), amount: 1 });
-        showBag();
-        message.innerHTML = 'Added. <a class="line" href="#bag">View bag</a>';
-      });
+      const garment = form.elements[design + '-garment'].value;
+      const colour = form.elements[design + '-colour'].value;
+      const buy = form.querySelector('.button');
+      form.querySelector('.price').textContent = '$' + prices[garment];
+      form.querySelector('.message').textContent = garment === 'tee' ? 'Choose your colour and size on the next page. XXL is $27.' : 'Choose your colour and size on the next page.';
+      buy.textContent = 'Buy this ' + names[garment];
+      buy.href = store + links[design][garment];
+      dress(form.parentElement.querySelector('.garment'), garment, colour);
+    }
+    document.querySelectorAll('.product form').forEach(function (form) {
+      showProduct(form);
+      form.addEventListener('change', function () { showProduct(form); });
     });
 
     document.querySelectorAll('.cards a').forEach(function (card) {
@@ -946,13 +824,8 @@
         const colour = shopForm.elements['shop-colour'].value;
         form.elements[design + '-garment'].value = garment;
         form.elements[design + '-colour'].value = colour;
-        form.querySelector('.price').textContent = '£' + prices[garment];
-        dress(form.parentElement.querySelector('.garment'), garment, colour);
+        showProduct(form);
       });
-    });
-
-    document.querySelector('#checkout').addEventListener('click', function () {
-      document.querySelector('#checkout-message').textContent = 'Checkout is not open yet. Nothing has been ordered.';
     });
 
     const slide = document.querySelector('.slide');
@@ -966,931 +839,6 @@
         slide.children[0].style.transform = 'translateX(' + seen * -0.55 + 'px)';
         slide.children[1].style.transform = 'translateX(' + seen * 0.16 + 'px)';
       }
-      last = scrollY;
-    });
-
-    function openPage() {
-      const page = document.getElementById(location.hash.slice(1) || 'front');
-      if (!page || !page.classList.contains('page')) return;
-      document.querySelectorAll('.page').forEach(function (other) {
-        other.hidden = other !== page;
-      });
-      document.querySelectorAll('#menu nav a').forEach(function (link) {
-        link.classList.toggle('here', link.hash === '#' + page.id || (link.hash === '#shop' && page.classList.contains('product')));
-      });
-      document.title = page.dataset.title ? page.dataset.title + ' | Revolting' : 'Revolting';
-      const place = page.id === 'front' ? frontPlace : 0;
-      if (smooth) {
-        smooth.resize();
-        smooth.scrollTo(place, { immediate: true, force: true });
-      } else {
-        scrollTo(0, place);
-      }
-    }
-    openPage();
-
-    history.scrollRestoration = 'manual';
-    addEventListener('click', function () {
-      if (!document.querySelector('#front').hidden) frontPlace = scrollY;
-    });
-    addEventListener('hashchange', function () {
-      if (lessMotion) {
-        openPage();
-        return;
-      }
-      document.body.classList.add('changing');
-      setTimeout(openPage, 730);
-      setTimeout(function () { document.body.classList.remove('changing'); }, 1600);
-    });
-  </script>
-</body>
-</html>
-
-<html lang="en">
-<head>
-  <meta charset="utf-8">
-  <title>Revolting</title>
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Revolting T-shirts and hoodies. Six designs in black or white.">
-  <link rel="icon" href="images/logo.svg">
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anybody:wdth,wght@50..150,100..900&family=Schibsted+Grotesk:wght@400..800&display=swap">
-  <style>
-    :root {
-      --yellow: #ffd800;
-      --red: #c30010;
-      --edge: max(4vw, 16px);
-      --smooth: cubic-bezier(.22, .8, .26, 1);
-    }
-    * { box-sizing: border-box; min-width: 0; }
-    body { margin: 0; background: white; color: black; color-scheme: light; font: 17px/1.55 "Schibsted Grotesk", Arial, sans-serif; overflow-x: clip; }
-    h1, h2, h3, .next b { margin: 0 0 14px; font-family: Anybody, Impact, sans-serif; font-stretch: 78%; font-weight: 800; line-height: 1.03; }
-    p { margin: 0 0 14px; }
-    a { color: inherit; text-decoration: none; }
-    svg { display: block; }
-    button { font: inherit; color: inherit; border: 0; cursor: pointer; }
-    [hidden] { display: none !important; }
-    :focus-visible { outline: 4px solid var(--red); outline-offset: 3px; }
-
-    .line, #menu nav a, .panels h2 a {
-      background: linear-gradient(var(--red), var(--red)) 0 100% / 0 4px no-repeat;
-      transition: background-size .6s var(--smooth);
-    }
-    .line:hover, #menu nav a:hover, #menu nav a.here, .panels h2 a:hover { background-size: 100% 4px; }
-    .line { font-weight: 700; padding-bottom: 6px; box-shadow: 0 4px var(--yellow); }
-    .field .line { box-shadow: 0 4px black; }
-
-    .button {
-      display: inline-block; padding: 13px 24px; color: white; font-weight: 700;
-      background: linear-gradient(105deg, var(--red) 50%, black 50.2%) 100% 0 / 230% 100%;
-      transition: background-position .6s var(--smooth);
-    }
-    .button:hover { background-position: 0 0; }
-    .price { font-weight: 700; }
-
-    .garment { position: relative; width: 100%; aspect-ratio: 10 / 11; background: center / contain no-repeat; transition: opacity .35s, rotate .9s var(--smooth), scale .9s var(--smooth); }
-    .garment::after { content: ""; position: absolute; background: center / contain no-repeat; }
-    .tee::after { left: 29%; top: 23%; width: 42%; height: 57.3%; }
-    .hoodie::after { left: 36%; top: 34%; width: 28%; height: 38.2%; }
-    .tee.black { background-image: url(images/tee-black.svg); }
-    .tee.white { background-image: url(images/tee-white.svg); }
-    .hoodie.black { background-image: url(images/hoodie-black.svg); }
-    .hoodie.white { background-image: url(images/hoodie-white.svg); }
-    .globe.black::after { background-image: url(images/globe-on-black.png); }
-    .globe.white::after { background-image: url(images/globe-on-white.png); }
-    .vultures.black::after { background-image: url(images/vultures-on-black.png); }
-    .vultures.white::after { background-image: url(images/vultures-on-white.png); }
-    .beast.black::after { background-image: url(images/beast-on-black.png); }
-    .beast.white::after { background-image: url(images/beast-on-white.png); }
-    .mouth.black::after { background-image: url(images/mouth-on-black.png); }
-    .mouth.white::after { background-image: url(images/mouth-on-white.png); }
-    .skull.black::after { background-image: url(images/skull-on-black.png); }
-    .skull.white::after { background-image: url(images/skull-on-white.png); }
-    .heart.black::after { background-image: url(images/heart-on-black.png); }
-    .heart.white::after { background-image: url(images/heart-on-white.png); }
-
-    .fade, .lines span {
-      opacity: 0; translate: 0 26px; filter: blur(8px);
-      transition: opacity 1.4s var(--smooth), translate 1.4s var(--smooth), filter 1.4s var(--smooth);
-    }
-    .lines span { display: inline-block; }
-    .lines span:nth-of-type(2) { transition-delay: .13s; }
-    .lines span:nth-of-type(3) { transition-delay: .26s; }
-    .fade.show, .lines.show span { opacity: 1; translate: 0 0; filter: blur(0); }
-
-    #menu { position: sticky; top: 0; z-index: 10; display: flex; align-items: center; gap: 28px; height: 60px; padding: 0 var(--edge); background: white; font-weight: 600; transition: translate .7s var(--smooth); }
-    #menu.away { translate: 0 -105%; }
-    #menu img { display: block; width: 64px; }
-    #menu nav { flex: 1; display: flex; gap: 26px; }
-    #menu nav a { line-height: 48px; }
-    #menu nav a:last-child { margin-left: auto; }
-
-    #name { container-type: inline-size; position: relative; z-index: 2; margin: 0 var(--edge); pointer-events: none; }
-    #name h1 { display: flex; justify-content: space-between; margin: 0; padding-top: .08em; font-size: 17cqw; line-height: .95; }
-    #name span {
-      font-stretch: normal; pointer-events: auto;
-      font-variation-settings: "wdth" var(--wide), "wght" calc(var(--wide) * 5 + 140);
-      transition: font-variation-settings .5s var(--smooth);
-      animation: rise 1.5s var(--smooth) calc(var(--n) * .07s) backwards;
-    }
-    #name h1:hover span { --wide: 75 !important; }
-    #name h1 span:hover { --wide: 150 !important; }
-    @keyframes rise { from { opacity: 0; translate: 0 .22em; } }
-
-    .top { display: grid; grid-template-columns: 4fr 8fr; align-items: center; padding: 0 var(--edge); overflow-x: clip; }
-    .leads { display: grid; position: relative; z-index: 1; }
-    .leads article { grid-area: 1 / 1; align-self: center; visibility: hidden; opacity: 0; filter: blur(6px); translate: 0 -16px; transition: .4s; }
-    .leads article.on { visibility: visible; opacity: 1; filter: blur(0); translate: 0 0; transition: .9s var(--smooth) .3s; }
-    .leads h2 { font-size: clamp(48px, 7vw, 110px); }
-    .leads p { font-size: 19px; }
-    .leads .button { margin-top: 10px; }
-    .burst { position: relative; width: 100%; max-width: min(860px, 84vh); min-width: 560px; justify-self: center; margin-top: -7vw; }
-    .burst svg { width: 100%; overflow: visible; }
-    .burst polygon { fill: var(--yellow); }
-    .burst text { font: 800 36px Anybody, Impact, sans-serif; dominant-baseline: central; transition: fill .35s; }
-    .needles, .ray { animation: burst 1.5s var(--smooth) backwards; }
-    @keyframes burst { from { transform: scale(.3) rotate(-14deg); } }
-    .ray { transition: scale .55s var(--smooth); }
-    .ray .red { fill: var(--red); scale: .3; transition: scale .55s var(--smooth); }
-    .ray.on { scale: 1.07; }
-    .ray.on .red { scale: 1; }
-    .ray.on text { fill: white; }
-    .ray:focus-visible { outline: none; }
-    .ray:focus-visible polygon { stroke: black; stroke-width: 6; }
-    .burst .garment { position: absolute; left: 22%; top: 20%; width: 56%; pointer-events: none; opacity: 0; scale: .9; rotate: -8deg; transition: .6s var(--smooth); }
-    .burst .garment.on { opacity: 1; scale: 1; rotate: 0deg; }
-
-    .z { position: relative; height: 58vw; min-height: 620px; margin-top: 60px; overflow: clip; }
-    .z svg { position: absolute; width: 100%; height: 100%; transition: 1.5s var(--smooth); }
-    .z .half { translate: 100% 0; }
-    .z .rod { clip-path: inset(0 100% 0 0); }
-    .z.show .half { translate: 0 0; }
-    .z.show .rod { clip-path: inset(0); }
-    .z .garment { position: absolute; width: 33vw; opacity: 0; transition: 1.6s var(--smooth) .3s; }
-    .z .one { left: 24vw; top: 5vw; translate: -12vw 0; rotate: -20deg; }
-    .z .two { right: 23vw; bottom: 3vw; translate: 12vw 0; rotate: 20deg; }
-    .z.show .garment { opacity: 1; translate: 0 0; rotate: -7deg; }
-    .z.show .two { rotate: 6deg; }
-    .z article { position: absolute; padding: 0 var(--edge); }
-    .z .first { top: 4.6vw; left: 0; }
-    .z .second { bottom: 4.2vw; right: 0; text-align: right; }
-    .z h2 { font-size: clamp(34px, 5.2vw, 84px); }
-
-    .panels { display: grid; grid-template-columns: 5fr 3fr 4fr; padding-top: 9vw; }
-    .panels .art { display: block; height: 38vw; overflow: hidden; clip-path: inset(0 0 100% 0); transition: clip-path 1.2s var(--smooth); }
-    .panels .art.show { clip-path: inset(0); }
-    .panels img { width: 100%; height: 100%; object-fit: cover; object-position: 50% 12%; transform-origin: 50% 25%; scale: 1.6; transition: scale 1.8s var(--smooth); }
-    .panels .show img { scale: 1.25; }
-    .panels .art:hover img { scale: 1.35; }
-    .panels div { padding: 24px 2.4vw 7vw 0; }
-    .panels article:first-child div { padding-left: var(--edge); }
-    .panels h2 { font-size: clamp(28px, 4vw, 64px); }
-
-    .field { position: relative; background: var(--yellow); clip-path: polygon(0 0, 58% 0, 58% 11vw, 100% 11vw, 100% 100%, 0 100%); }
-    .field header { padding: 13vw var(--edge) 9vw; }
-    .field header h2 { font-size: clamp(38px, 8.2vw, 156px); line-height: .94; margin-bottom: 40px; }
-    .field header h2 span:nth-of-type(odd) { translate: -3vw 0; }
-    .field header h2 span:nth-of-type(even) { translate: 3vw 0; }
-    .field header h2.show span { translate: 0 0; }
-    .field header .garment { position: absolute; right: var(--edge); top: 14vw; width: 32vw; }
-    .blocks { display: grid; grid-template-columns: 1fr 1fr 1fr; align-items: start; }
-    .blocks article { padding: 5vw 2.6vw 44px var(--edge); background: white; clip-path: inset(0 0 100% 0); transition: clip-path 1.1s var(--smooth); }
-    .blocks article:nth-child(2) { padding-top: 13vw; background: var(--red); color: white; transition-delay: .13s; }
-    .blocks article:nth-child(3) { padding-top: 21vw; background: black; color: white; transition-delay: .26s; }
-    .blocks.show article { clip-path: inset(0); }
-    .blocks h3 { font-size: clamp(28px, 3.4vw, 56px); }
-    .blocks .fade { transition-delay: .5s; }
-
-    .shop, .plain { position: relative; padding: 30px var(--edge) 60px; }
-    .shop h1, .plain h1 { font-size: clamp(56px, 13vw, 200px); font-stretch: 150%; font-weight: 900; margin-bottom: .15em; }
-    .cards { display: grid; grid-template-columns: 1fr 1fr 1fr; margin: 40px calc(var(--edge) * -1) 0; }
-    .cards a { display: block; padding: 4vw 3vw 26px; }
-    .cards article:nth-child(1), .cards article:nth-child(5) { background: var(--yellow); }
-    .cards article:nth-child(3), .cards article:nth-child(4) { background: var(--red); color: white; }
-    .cards .garment { margin-bottom: 20px; }
-    .cards a:hover .garment { rotate: -4deg; scale: 1.05; }
-    .cards h2 { font-size: clamp(28px, 3.6vw, 56px); margin-bottom: 4px; }
-    .cards p { margin: 0; }
-
-    .choices { display: flex; flex-wrap: wrap; gap: 10px 40px; }
-    fieldset { border: 0; padding: 0; margin: 0 0 20px; }
-    legend { padding: 0; margin-bottom: 8px; font-weight: 700; }
-    label { display: inline-block; margin: 0 4px 6px 0; cursor: pointer; }
-    label input { position: absolute; opacity: 0; }
-    label span {
-      display: block; min-width: 54px; padding: 10px 16px; text-align: center; font-weight: 700; box-shadow: inset 0 0 0 3px black;
-      background: linear-gradient(black, black) 0 0 / 0 100% no-repeat white;
-      transition: background-size .5s var(--smooth), color .35s;
-    }
-    label:hover span { background-size: 10% 100%; }
-    label input:checked + span { background-size: 100% 100%; color: white; }
-    label input:focus-visible + span { outline: 4px solid var(--red); outline-offset: 3px; }
-
-    .product { display: grid; grid-template-columns: 7fr 5fr; gap: 40px 5vw; align-items: center; padding: 0 var(--edge); }
-    .photo { margin-left: calc(var(--edge) * -1); padding: 4vw; background: var(--yellow); clip-path: polygon(0 0, 100% 0, 88% 100%, 0 100%); }
-    .photo .garment { width: 92%; }
-    .product h1 { font-size: clamp(52px, 8vw, 130px); }
-    .product form { padding: 30px 0; }
-    .product .price { font-size: 26px; }
-    .message { min-height: 28px; margin: 14px 0 0; font-weight: 700; }
-    .next {
-      grid-column: 1 / -1; margin: 30px calc(var(--edge) * -1) 40px; padding: 60px var(--edge) 80px; color: white;
-      background: linear-gradient(105deg, var(--red) 50%, black 50.2%) 100% 0 / 230% 100%;
-      clip-path: polygon(0 0, 100% 40px, 100% 100%, 0 calc(100% - 40px));
-      transition: background-position .9s var(--smooth);
-    }
-    .next:hover { background-position: 0 0; }
-    .next b { display: block; margin: 10px 0 0; font-size: clamp(40px, 6vw, 90px); }
-
-    .item { display: grid; grid-template-columns: 130px 1fr auto auto; gap: 24px; align-items: center; padding: 18px 0; border-bottom: 4px solid black; }
-    .item h2 { font-size: 34px; margin: 0; }
-    .item p { margin: 0; }
-    .amount { display: flex; align-items: center; }
-    .amount button { width: 44px; height: 44px; background: black; color: white; font-size: 22px; transition: background .4s; }
-    .amount button:hover { background: var(--red); }
-    .amount span { width: 44px; text-align: center; font-weight: 700; }
-    .item .price { width: 80px; text-align: right; font-size: 20px; }
-    .total { display: flex; justify-content: space-between; margin: 30px 0; font: 800 clamp(34px, 5vw, 70px)/1 Anybody, Impact, sans-serif; }
-    .plain section { max-width: 700px; margin-bottom: 40px; }
-    .plain section h2 { font-size: 40px; }
-
-    footer { display: grid; grid-template-columns: 5fr 7fr; gap: 40px 5vw; align-items: center; padding: 7vw var(--edge) 100px; }
-    footer img { width: 100%; }
-    footer h2 { font-size: clamp(34px, 4.6vw, 64px); }
-    footer nav { display: flex; flex-wrap: wrap; gap: 20px 26px; margin-top: 26px; }
-
-    .wipe { position: fixed; top: 0; left: 0; z-index: 20; width: 190vw; height: 100vh; translate: 105vw 0; pointer-events: none; clip-path: polygon(45vw 0, 100% 0, calc(100% - 45vw) 100%, 0 100%); }
-    .wipe.first { background: var(--red); }
-    .wipe.second { background: var(--yellow); }
-    .changing .wipe.first { animation: first 1.6s var(--smooth); }
-    .changing .wipe.second { animation: second 1.6s var(--smooth); }
-    @keyframes first { 0% { translate: 105vw 0; } 40%, 56% { translate: -45vw 0; } 100% { translate: -195vw 0; } }
-    @keyframes second { 0%, 7% { translate: 105vw 0; } 44%, 48% { translate: -45vw 0; } 92%, 100% { translate: -195vw 0; } }
-
-    @media (max-width: 760px) {
-      .top, .product, footer { grid-template-columns: 1fr; }
-      .burst { order: -1; min-width: 0; margin: 0 0 24px; }
-      .burst text { font-size: 42px; }
-      .z { height: 185vw; min-height: 0; }
-      .z .garment { width: 56vw; }
-      .z .one { left: 3vw; top: 40vw; }
-      .z .two { right: 2vw; bottom: 42vw; }
-      .z .first { top: 34px; }
-      .z .second { bottom: 34px; }
-      .cards { grid-template-columns: 1fr 1fr; }
-      .cards article:nth-child(n) { background: white; color: black; }
-      .cards article:nth-child(4n + 1), .cards article:nth-child(4n) { background: var(--yellow); }
-      .photo { margin-right: calc(var(--edge) * -1); clip-path: polygon(0 0, 100% 0, 100% 90%, 0 100%); }
-      .photo .garment { width: 100%; }
-      .item { grid-template-columns: 90px 1fr auto; gap: 12px 16px; }
-      .item .amount { grid-column: 2; }
-      .item .price { width: auto; }
-      #menu, #menu nav { gap: 20px; }
-    }
-    @media (max-width: 620px) {
-      .panels, .blocks { grid-template-columns: 1fr; }
-      .panels .art { height: 90vw; }
-      .panels div { padding: 18px var(--edge) 46px; }
-      .field header .garment { position: static; width: 80%; margin: 0 auto 30px; }
-      .blocks article:nth-child(n) { padding: 44px var(--edge); }
-      .blocks article:nth-child(2) { margin-left: 12vw; }
-      .blocks article:nth-child(3) { margin-left: 24vw; }
-    }
-    @media (prefers-reduced-motion: reduce) { * { animation: none !important; transition: none !important; } }
-  </style>
-</head>
-<body>
-
-  <header id="menu">
-    <a href="#front"><img src="images/logo.svg" alt="Revolting front page"></a>
-    <nav>
-      <a href="#shop">Shop</a>
-      <a href="#help">Help</a>
-      <a href="#bag">Bag <span id="count">0</span></a>
-    </nav>
-  </header>
-
-  <main class="page" id="front">
-    <div id="name"><h1 aria-label="Revolting">
-      <span style="--wide:74; --n:0">R</span>
-      <span style="--wide:84; --n:1">e</span>
-      <span style="--wide:110; --n:2">v</span>
-      <span style="--wide:143; --n:3">o</span>
-      <span style="--wide:147; --n:4">l</span>
-      <span style="--wide:117; --n:5">t</span>
-      <span style="--wide:88; --n:6">i</span>
-      <span style="--wide:75; --n:7">n</span>
-      <span style="--wide:72; --n:8">g</span>
-    </h1></div>
-
-    <section class="top">
-      <div class="leads">
-      <article data-design="globe">
-        <h2>Globe</h2>
-        <p>The world on a hook, cut into slices.</p>
-        <p class="price">T-shirt <span data-price="tee"></span>, hoodie <span data-price="hoodie"></span></p>
-        <a class="button" href="#globe">Choose a size</a>
-      </article>
-      <article data-design="vultures">
-        <h2>Vultures</h2>
-        <p>A vulture feeding with its wings open.</p>
-        <p class="price">T-shirt <span data-price="tee"></span>, hoodie <span data-price="hoodie"></span></p>
-        <a class="button" href="#vultures">Choose a size</a>
-      </article>
-      <article data-design="beast">
-        <h2>Beast</h2>
-        <p>Chimneys for horns and a mouth full of teeth.</p>
-        <p class="price">T-shirt <span data-price="tee"></span>, hoodie <span data-price="hoodie"></span></p>
-        <a class="button" href="#beast">Choose a size</a>
-      </article>
-      <article data-design="mouth">
-        <h2>Mouth</h2>
-        <p>A tank driving over an open mouth.</p>
-        <p class="price">T-shirt <span data-price="tee"></span>, hoodie <span data-price="hoodie"></span></p>
-        <a class="button" href="#mouth">Choose a size</a>
-      </article>
-      <article data-design="skull">
-        <h2>Skull</h2>
-        <p>Burning eyes and tower blocks for teeth.</p>
-        <p class="price">T-shirt <span data-price="tee"></span>, hoodie <span data-price="hoodie"></span></p>
-        <a class="button" href="#skull">Choose a size</a>
-      </article>
-      <article data-design="heart">
-        <h2>Heart</h2>
-        <p>A heart split in two by a hammer.</p>
-        <p class="price">T-shirt <span data-price="tee"></span>, hoodie <span data-price="hoodie"></span></p>
-        <a class="button" href="#heart">Choose a size</a>
-      </article>
-      </div>
-      <div class="burst">
-        <svg viewBox="-500 -500 1000 1000" aria-label="Choose a design">
-          <g class="needles">
-          <polygon transform="rotate(-104)" points="0,0 268,-13 900,0 268,13"/>
-          <polygon transform="rotate(-84)" points="0,0 268,-13 440,0 268,13"/>
-          <polygon transform="rotate(-35)" points="0,0 268,-13 1500,0 268,13"/>
-          <polygon transform="rotate(11)" points="0,0 268,-13 500,0 268,13"/>
-          <polygon transform="rotate(62)" points="0,0 268,-13 1300,0 268,13"/>
-          <polygon transform="rotate(90)" points="0,0 268,-13 590,0 268,13"/>
-          <polygon transform="rotate(118)" points="0,0 268,-13 1300,0 268,13"/>
-          <polygon transform="rotate(165)" points="0,0 268,-13 1700,0 268,13"/>
-          <polygon transform="rotate(212)" points="0,0 268,-13 1100,0 268,13"/>
-          </g>
-          <g transform="rotate(-56)">
-            <a class="ray" href="#globe" data-design="globe">
-              <polygon points="0,0 263,-62 640,0 263,62"/>
-              <polygon class="red" points="0,0 263,-62 640,0 263,62"/>
-              <text x="300">Globe</text>
-            </a>
-          </g>
-          <g transform="rotate(-14)">
-            <a class="ray" href="#vultures" data-design="vultures">
-              <polygon points="0,0 263,-62 720,0 263,62"/>
-              <polygon class="red" points="0,0 263,-62 720,0 263,62"/>
-              <text x="300">Vultures</text>
-            </a>
-          </g>
-          <g transform="rotate(37)">
-            <a class="ray" href="#beast" data-design="beast">
-              <polygon points="0,0 263,-62 680,0 263,62"/>
-              <polygon class="red" points="0,0 263,-62 680,0 263,62"/>
-              <text x="300">Beast</text>
-            </a>
-          </g>
-          <g transform="rotate(143)">
-            <a class="ray" href="#mouth" data-design="mouth">
-              <polygon points="0,0 263,-62 620,0 263,62"/>
-              <polygon class="red" points="0,0 263,-62 620,0 263,62"/>
-              <text x="-330" text-anchor="end" transform="rotate(180)">Mouth</text>
-            </a>
-          </g>
-          <g transform="rotate(188)">
-            <a class="ray" href="#skull" data-design="skull">
-              <polygon points="0,0 263,-62 660,0 263,62"/>
-              <polygon class="red" points="0,0 263,-62 660,0 263,62"/>
-              <text x="-300" text-anchor="end" transform="rotate(180)">Skull</text>
-            </a>
-          </g>
-          <g transform="rotate(236)">
-            <a class="ray" href="#heart" data-design="heart">
-              <polygon points="0,0 263,-62 640,0 263,62"/>
-              <polygon class="red" points="0,0 263,-62 640,0 263,62"/>
-              <text x="-330" text-anchor="end" transform="rotate(180)">Heart</text>
-            </a>
-          </g>
-          <polygon points="97,-253 198,-185 241,-123 271,-5 248,110 174,208 -174,208 -248,110 -270,24 -253,-97 -198,-185 -97,-253"/>
-        </svg>
-      <div class="garment globe tee black" data-design="globe"></div>
-      <div class="garment vultures tee black" data-design="vultures"></div>
-      <div class="garment beast tee black" data-design="beast"></div>
-      <div class="garment mouth tee black" data-design="mouth"></div>
-      <div class="garment skull tee black" data-design="skull"></div>
-      <div class="garment heart tee black" data-design="heart"></div>
-      </div>
-    </section>
-
-    <section class="z watch">
-      <svg class="half" viewBox="0 0 100 100" preserveAspectRatio="none"><path d="M100 0 V100 H0 Z" fill="#ffd800"/></svg>
-      <svg class="rod" viewBox="0 0 100 100" preserveAspectRatio="none"><path d="M0 0 H100 L0 100 H100" fill="none" stroke="#c30010" stroke-width="28" vector-effect="non-scaling-stroke"/></svg>
-      <div class="garment one vultures tee white"></div>
-      <div class="garment two globe hoodie black"></div>
-      <article class="first">
-        <h2 class="fade">T-shirts</h2>
-        <p class="price fade"><span data-price="tee"></span></p>
-        <a class="line" href="#shop" data-garment="tee">Shop T-shirts</a>
-      </article>
-      <article class="second">
-        <h2 class="fade">Hoodies</h2>
-        <p class="price fade"><span data-price="hoodie"></span></p>
-        <a class="line" href="#shop" data-garment="hoodie">Shop hoodies</a>
-      </article>
-    </section>
-
-    <section class="panels">
-      <article>
-        <a class="art watch" href="#mouth" style="background:#ffd800"><img src="images/mouth-on-white.png" alt="Mouth design"></a>
-        <div><h2 class="fade"><a href="#mouth">Mouth</a></h2></div>
-      </article>
-      <article>
-        <a class="art watch" href="#skull" style="background:#171514"><img src="images/skull-on-black.png" alt="Skull design"></a>
-        <div><h2 class="fade"><a href="#skull">Skull</a></h2></div>
-      </article>
-      <article>
-        <a class="art watch" href="#beast" style="background:#c30010"><img src="images/beast-on-white.png" alt="Beast design"></a>
-        <div><h2 class="fade"><a href="#beast">Beast</a></h2></div>
-      </article>
-    </section>
-
-    <section class="field">
-      <header>
-        <h2 class="lines"><span>Six designs.</span><br><span>Two garments.</span><br><span>Black or white.</span></h2>
-        <div class="garment heart hoodie white fade"></div>
-        <a class="line" href="#shop">See everything</a>
-      </header>
-      <div class="blocks watch">
-        <article>
-          <h3 class="fade">Delivery</h3>
-          <p class="fade">Your delivery prices and times go here.</p>
-        </article>
-        <article>
-          <h3 class="fade">Returns</h3>
-          <p class="fade">Your returns policy goes here.</p>
-        </article>
-        <article>
-          <h3 class="fade">Sizes</h3>
-          <p class="fade">Your size guide goes here.</p>
-        </article>
-      </div>
-    </section>
-  </main>
-
-  <main class="page shop" id="shop" data-title="Shop" hidden>
-    <h1 class="fade">Shop</h1>
-    <form class="choices">
-      <fieldset>
-        <legend>Garment</legend>
-        <label><input type="radio" name="shop-garment" value="tee" checked><span>T-shirts</span></label>
-        <label><input type="radio" name="shop-garment" value="hoodie"><span>Hoodies</span></label>
-      </fieldset>
-      <fieldset>
-        <legend>Colour</legend>
-        <label><input type="radio" name="shop-colour" value="black" checked><span>Black</span></label>
-        <label><input type="radio" name="shop-colour" value="white"><span>White</span></label>
-      </fieldset>
-    </form>
-    <div class="cards">
-    <article class="fade">
-      <a href="#globe">
-        <div class="garment globe tee black"></div>
-        <h2>Globe</h2>
-        <p class="price"></p>
-      </a>
-    </article>
-    <article class="fade">
-      <a href="#vultures">
-        <div class="garment vultures tee black"></div>
-        <h2>Vultures</h2>
-        <p class="price"></p>
-      </a>
-    </article>
-    <article class="fade">
-      <a href="#beast">
-        <div class="garment beast tee black"></div>
-        <h2>Beast</h2>
-        <p class="price"></p>
-      </a>
-    </article>
-    <article class="fade">
-      <a href="#mouth">
-        <div class="garment mouth tee black"></div>
-        <h2>Mouth</h2>
-        <p class="price"></p>
-      </a>
-    </article>
-    <article class="fade">
-      <a href="#skull">
-        <div class="garment skull tee black"></div>
-        <h2>Skull</h2>
-        <p class="price"></p>
-      </a>
-    </article>
-    <article class="fade">
-      <a href="#heart">
-        <div class="garment heart tee black"></div>
-        <h2>Heart</h2>
-        <p class="price"></p>
-      </a>
-    </article>
-    </div>
-  </main>
-
-  <main class="page product" id="globe" data-title="Globe" hidden>
-    <div class="photo fade"><div class="garment globe tee black" role="img" aria-label="Globe design"></div></div>
-    <form class="fade" data-design="globe" data-name="Globe">
-      <h1>Globe</h1>
-      <p>The world on a hook, cut into slices.</p>
-      <p class="price"></p>
-      <fieldset>
-        <legend>Garment</legend>
-        <label><input type="radio" name="globe-garment" value="tee" checked><span>T-shirt</span></label>
-        <label><input type="radio" name="globe-garment" value="hoodie"><span>Hoodie</span></label>
-      </fieldset>
-      <fieldset>
-        <legend>Colour</legend>
-        <label><input type="radio" name="globe-colour" value="black" checked><span>Black</span></label>
-        <label><input type="radio" name="globe-colour" value="white"><span>White</span></label>
-      </fieldset>
-      <fieldset>
-        <legend>Size</legend>
-        <label><input type="radio" name="globe-size" value="S"><span>S</span></label>
-        <label><input type="radio" name="globe-size" value="M"><span>M</span></label>
-        <label><input type="radio" name="globe-size" value="L"><span>L</span></label>
-        <label><input type="radio" name="globe-size" value="XL"><span>XL</span></label>
-        <label><input type="radio" name="globe-size" value="XXL"><span>XXL</span></label>
-      </fieldset>
-      <button class="button">Add to bag</button>
-      <p class="message" role="status"></p>
-    </form>
-    <a class="next" href="#vultures">Next design <b>Vultures</b></a>
-  </main>
-
-  <main class="page product" id="vultures" data-title="Vultures" hidden>
-    <div class="photo fade"><div class="garment vultures tee black" role="img" aria-label="Vultures design"></div></div>
-    <form class="fade" data-design="vultures" data-name="Vultures">
-      <h1>Vultures</h1>
-      <p>A vulture feeding with its wings open.</p>
-      <p class="price"></p>
-      <fieldset>
-        <legend>Garment</legend>
-        <label><input type="radio" name="vultures-garment" value="tee" checked><span>T-shirt</span></label>
-        <label><input type="radio" name="vultures-garment" value="hoodie"><span>Hoodie</span></label>
-      </fieldset>
-      <fieldset>
-        <legend>Colour</legend>
-        <label><input type="radio" name="vultures-colour" value="black" checked><span>Black</span></label>
-        <label><input type="radio" name="vultures-colour" value="white"><span>White</span></label>
-      </fieldset>
-      <fieldset>
-        <legend>Size</legend>
-        <label><input type="radio" name="vultures-size" value="S"><span>S</span></label>
-        <label><input type="radio" name="vultures-size" value="M"><span>M</span></label>
-        <label><input type="radio" name="vultures-size" value="L"><span>L</span></label>
-        <label><input type="radio" name="vultures-size" value="XL"><span>XL</span></label>
-        <label><input type="radio" name="vultures-size" value="XXL"><span>XXL</span></label>
-      </fieldset>
-      <button class="button">Add to bag</button>
-      <p class="message" role="status"></p>
-    </form>
-    <a class="next" href="#beast">Next design <b>Beast</b></a>
-  </main>
-
-  <main class="page product" id="beast" data-title="Beast" hidden>
-    <div class="photo fade"><div class="garment beast tee black" role="img" aria-label="Beast design"></div></div>
-    <form class="fade" data-design="beast" data-name="Beast">
-      <h1>Beast</h1>
-      <p>Chimneys for horns and a mouth full of teeth.</p>
-      <p class="price"></p>
-      <fieldset>
-        <legend>Garment</legend>
-        <label><input type="radio" name="beast-garment" value="tee" checked><span>T-shirt</span></label>
-        <label><input type="radio" name="beast-garment" value="hoodie"><span>Hoodie</span></label>
-      </fieldset>
-      <fieldset>
-        <legend>Colour</legend>
-        <label><input type="radio" name="beast-colour" value="black" checked><span>Black</span></label>
-        <label><input type="radio" name="beast-colour" value="white"><span>White</span></label>
-      </fieldset>
-      <fieldset>
-        <legend>Size</legend>
-        <label><input type="radio" name="beast-size" value="S"><span>S</span></label>
-        <label><input type="radio" name="beast-size" value="M"><span>M</span></label>
-        <label><input type="radio" name="beast-size" value="L"><span>L</span></label>
-        <label><input type="radio" name="beast-size" value="XL"><span>XL</span></label>
-        <label><input type="radio" name="beast-size" value="XXL"><span>XXL</span></label>
-      </fieldset>
-      <button class="button">Add to bag</button>
-      <p class="message" role="status"></p>
-    </form>
-    <a class="next" href="#mouth">Next design <b>Mouth</b></a>
-  </main>
-
-  <main class="page product" id="mouth" data-title="Mouth" hidden>
-    <div class="photo fade"><div class="garment mouth tee black" role="img" aria-label="Mouth design"></div></div>
-    <form class="fade" data-design="mouth" data-name="Mouth">
-      <h1>Mouth</h1>
-      <p>A tank driving over an open mouth.</p>
-      <p class="price"></p>
-      <fieldset>
-        <legend>Garment</legend>
-        <label><input type="radio" name="mouth-garment" value="tee" checked><span>T-shirt</span></label>
-        <label><input type="radio" name="mouth-garment" value="hoodie"><span>Hoodie</span></label>
-      </fieldset>
-      <fieldset>
-        <legend>Colour</legend>
-        <label><input type="radio" name="mouth-colour" value="black" checked><span>Black</span></label>
-        <label><input type="radio" name="mouth-colour" value="white"><span>White</span></label>
-      </fieldset>
-      <fieldset>
-        <legend>Size</legend>
-        <label><input type="radio" name="mouth-size" value="S"><span>S</span></label>
-        <label><input type="radio" name="mouth-size" value="M"><span>M</span></label>
-        <label><input type="radio" name="mouth-size" value="L"><span>L</span></label>
-        <label><input type="radio" name="mouth-size" value="XL"><span>XL</span></label>
-        <label><input type="radio" name="mouth-size" value="XXL"><span>XXL</span></label>
-      </fieldset>
-      <button class="button">Add to bag</button>
-      <p class="message" role="status"></p>
-    </form>
-    <a class="next" href="#skull">Next design <b>Skull</b></a>
-  </main>
-
-  <main class="page product" id="skull" data-title="Skull" hidden>
-    <div class="photo fade"><div class="garment skull tee black" role="img" aria-label="Skull design"></div></div>
-    <form class="fade" data-design="skull" data-name="Skull">
-      <h1>Skull</h1>
-      <p>Burning eyes and tower blocks for teeth.</p>
-      <p class="price"></p>
-      <fieldset>
-        <legend>Garment</legend>
-        <label><input type="radio" name="skull-garment" value="tee" checked><span>T-shirt</span></label>
-        <label><input type="radio" name="skull-garment" value="hoodie"><span>Hoodie</span></label>
-      </fieldset>
-      <fieldset>
-        <legend>Colour</legend>
-        <label><input type="radio" name="skull-colour" value="black" checked><span>Black</span></label>
-        <label><input type="radio" name="skull-colour" value="white"><span>White</span></label>
-      </fieldset>
-      <fieldset>
-        <legend>Size</legend>
-        <label><input type="radio" name="skull-size" value="S"><span>S</span></label>
-        <label><input type="radio" name="skull-size" value="M"><span>M</span></label>
-        <label><input type="radio" name="skull-size" value="L"><span>L</span></label>
-        <label><input type="radio" name="skull-size" value="XL"><span>XL</span></label>
-        <label><input type="radio" name="skull-size" value="XXL"><span>XXL</span></label>
-      </fieldset>
-      <button class="button">Add to bag</button>
-      <p class="message" role="status"></p>
-    </form>
-    <a class="next" href="#heart">Next design <b>Heart</b></a>
-  </main>
-
-  <main class="page product" id="heart" data-title="Heart" hidden>
-    <div class="photo fade"><div class="garment heart tee black" role="img" aria-label="Heart design"></div></div>
-    <form class="fade" data-design="heart" data-name="Heart">
-      <h1>Heart</h1>
-      <p>A heart split in two by a hammer.</p>
-      <p class="price"></p>
-      <fieldset>
-        <legend>Garment</legend>
-        <label><input type="radio" name="heart-garment" value="tee" checked><span>T-shirt</span></label>
-        <label><input type="radio" name="heart-garment" value="hoodie"><span>Hoodie</span></label>
-      </fieldset>
-      <fieldset>
-        <legend>Colour</legend>
-        <label><input type="radio" name="heart-colour" value="black" checked><span>Black</span></label>
-        <label><input type="radio" name="heart-colour" value="white"><span>White</span></label>
-      </fieldset>
-      <fieldset>
-        <legend>Size</legend>
-        <label><input type="radio" name="heart-size" value="S"><span>S</span></label>
-        <label><input type="radio" name="heart-size" value="M"><span>M</span></label>
-        <label><input type="radio" name="heart-size" value="L"><span>L</span></label>
-        <label><input type="radio" name="heart-size" value="XL"><span>XL</span></label>
-        <label><input type="radio" name="heart-size" value="XXL"><span>XXL</span></label>
-      </fieldset>
-      <button class="button">Add to bag</button>
-      <p class="message" role="status"></p>
-    </form>
-    <a class="next" href="#globe">Next design <b>Globe</b></a>
-  </main>
-
-  <main class="page plain" id="bag" data-title="Bag" hidden>
-    <h1 class="fade">Bag</h1>
-    <div id="items"></div>
-    <div id="paying">
-      <p class="total"><span>Total</span> <span id="total"></span></p>
-      <button class="button" id="checkout">Checkout</button>
-      <p class="message" id="checkout-message" role="status"></p>
-    </div>
-    <p id="empty">Your bag is empty. <a class="line" href="#shop">Go to the shop</a></p>
-  </main>
-
-  <main class="page plain" id="help" data-title="Help" hidden>
-    <h1 class="fade">Help</h1>
-    <section class="fade"><h2>Delivery</h2><p>Your delivery prices and times go here.</p></section>
-    <section class="fade"><h2>Returns</h2><p>Your returns policy goes here.</p></section>
-    <section class="fade"><h2>Sizes</h2><p>Your size guide goes here.</p></section>
-    <section class="fade"><h2>Contact</h2><p>Your email address goes here.</p></section>
-  </main>
-
-  <footer>
-    <img src="images/logo.svg" alt="">
-    <div>
-      <h2 class="fade">Revolting</h2>
-      <nav>
-        <a class="line" href="#front">Front page</a>
-        <a class="line" href="#shop">Shop</a>
-        <a class="line" href="#help">Help</a>
-        <a class="line" href="#bag">Bag</a>
-      </nav>
-    </div>
-  </footer>
-
-  <div class="wipe first"></div>
-  <div class="wipe second"></div>
-
-  <script src="https://cdn.jsdelivr.net/npm/lenis@1.1.20/dist/lenis.min.js"></script>
-  <script>
-    const prices = { tee: 28, hoodie: 52 };
-    const names = { tee: 'T-shirt', hoodie: 'Hoodie' };
-    const menu = document.querySelector('#menu');
-    const needles = document.querySelector('.needles');
-    const lessMotion = matchMedia('(prefers-reduced-motion: reduce)').matches;
-
-    document.querySelectorAll('[data-price]').forEach(function (place) {
-      place.textContent = '£' + prices[place.dataset.price];
-    });
-
-    let smooth = null;
-    if (window.Lenis && !lessMotion) {
-      smooth = new Lenis({ lerp: 0.065, autoRaf: true });
-    }
-
-    const watcher = new IntersectionObserver(function (items) {
-      items.forEach(function (item) {
-        item.target.classList.toggle('show', item.isIntersecting);
-      });
-    }, { rootMargin: '0px 0px -7% 0px' });
-    document.querySelectorAll('.fade, .lines, .watch').forEach(function (thing) {
-      watcher.observe(thing);
-    });
-
-    function choose(design) {
-      document.querySelectorAll('.top .on').forEach(function (old) {
-        old.classList.remove('on');
-      });
-      document.querySelectorAll('.top [data-design=' + design + ']').forEach(function (part) {
-        part.classList.add('on');
-      });
-    }
-    document.querySelectorAll('.ray').forEach(function (ray) {
-      const design = ray.dataset.design;
-      ray.addEventListener('pointerenter', function (event) {
-        if (event.pointerType === 'mouse') choose(design);
-      });
-      ray.addEventListener('keyup', function () { choose(design); });
-      ray.addEventListener('click', function (event) {
-        if (!ray.classList.contains('on')) {
-          event.preventDefault();
-          choose(design);
-        }
-      });
-    });
-    choose('globe');
-
-    function dress(picture, garment, colour) {
-      picture.style.opacity = 0;
-      setTimeout(function () {
-        picture.classList.remove('tee', 'hoodie', 'black', 'white');
-        picture.classList.add(garment, colour);
-        picture.style.opacity = 1;
-      }, 350);
-    }
-
-    const shopForm = document.querySelector('#shop form');
-    function updateShop() {
-      const garment = shopForm.elements['shop-garment'].value;
-      const colour = shopForm.elements['shop-colour'].value;
-      document.querySelectorAll('.cards .garment').forEach(function (picture) {
-        dress(picture, garment, colour);
-      });
-      document.querySelectorAll('.cards .price').forEach(function (price) {
-        price.textContent = '£' + prices[garment];
-      });
-    }
-    shopForm.addEventListener('change', updateShop);
-    updateShop();
-    document.querySelectorAll('[data-garment]').forEach(function (link) {
-      link.addEventListener('click', function () {
-        shopForm.elements['shop-garment'].value = link.dataset.garment;
-        updateShop();
-      });
-    });
-
-    let bag = [];
-    try { bag = JSON.parse(localStorage.getItem('bag')) || []; } catch (error) { bag = []; }
-
-    function showBag() {
-      try { localStorage.setItem('bag', JSON.stringify(bag)); } catch (error) {}
-      let count = 0;
-      let total = 0;
-      const list = document.querySelector('#items');
-      list.innerHTML = '';
-      bag.forEach(function (item, number) {
-        const cost = prices[item.garment] * item.amount;
-        count = count + item.amount;
-        total = total + cost;
-        const row = document.createElement('div');
-        row.className = 'item';
-        row.innerHTML = `
-          <div class="garment ${item.design} ${item.garment} ${item.colour}"></div>
-          <div><h2>${item.name}</h2><p>${names[item.garment]}, ${item.colour}, ${item.size}</p></div>
-          <div class="amount">
-            <button aria-label="Remove one">−</button>
-            <span>${item.amount}</span>
-            <button aria-label="Add one">+</button>
-          </div>
-          <p class="price">£${cost}</p>`;
-        const buttons = row.querySelectorAll('button');
-        buttons[0].addEventListener('click', function () {
-          item.amount = item.amount - 1;
-          if (item.amount === 0) bag.splice(number, 1);
-          showBag();
-        });
-        buttons[1].addEventListener('click', function () {
-          item.amount = item.amount + 1;
-          showBag();
-        });
-        list.append(row);
-      });
-      document.querySelector('#count').textContent = count;
-      document.querySelector('#total').textContent = '£' + total;
-      document.querySelector('#paying').hidden = count === 0;
-      document.querySelector('#empty').hidden = count > 0;
-      document.querySelector('#checkout-message').textContent = '';
-    }
-    showBag();
-
-    document.querySelectorAll('.product form').forEach(function (form) {
-      const design = form.dataset.design;
-      const picture = form.parentElement.querySelector('.garment');
-      const message = form.querySelector('.message');
-      function read(name) { return form.elements[design + '-' + name].value; }
-      function showPrice() { form.querySelector('.price').textContent = '£' + prices[read('garment')]; }
-      showPrice();
-
-      form.addEventListener('change', function (event) {
-        message.textContent = '';
-        showPrice();
-        if (!event.target.name.endsWith('size')) dress(picture, read('garment'), read('colour'));
-      });
-
-      form.addEventListener('submit', function (event) {
-        event.preventDefault();
-        if (!read('size')) {
-          message.textContent = 'Choose a size first.';
-          return;
-        }
-        const same = bag.find(function (item) {
-          return item.design === design && item.garment === read('garment') && item.colour === read('colour') && item.size === read('size');
-        });
-        if (same) same.amount = same.amount + 1;
-        else bag.push({ design: design, name: form.dataset.name, garment: read('garment'), colour: read('colour'), size: read('size'), amount: 1 });
-        showBag();
-        message.innerHTML = 'Added. <a class="line" href="#bag">View bag</a>';
-      });
-    });
-
-    document.querySelectorAll('.cards a').forEach(function (card) {
-      card.addEventListener('click', function () {
-        const design = card.hash.slice(1);
-        const form = document.querySelector('.product form[data-design=' + design + ']');
-        const garment = shopForm.elements['shop-garment'].value;
-        const colour = shopForm.elements['shop-colour'].value;
-        form.elements[design + '-garment'].value = garment;
-        form.elements[design + '-colour'].value = colour;
-        form.querySelector('.price').textContent = '£' + prices[garment];
-        dress(form.parentElement.querySelector('.garment'), garment, colour);
-      });
-    });
-
-    document.querySelector('#checkout').addEventListener('click', function () {
-      document.querySelector('#checkout-message').textContent = 'Checkout is not open yet. Nothing has been ordered.';
-    });
-
-    let last = 0;
-    let frontPlace = 0;
-    addEventListener('scroll', function () {
-      menu.classList.toggle('away', scrollY > last && scrollY > 90);
-      needles.style.rotate = scrollY * 0.018 + 'deg';
       last = scrollY;
     });
 
